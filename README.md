@@ -12,8 +12,9 @@ occupancy rates, exit trends, property names, and the AI assistant's responses a
 all invented for the purpose of demonstrating a user interface.
 
 - **No real resident, household, or tenancy record is represented.**
-- **Property names are fictional.** "Riverbend Commons," "Highland Terrace," and the
-  rest do not correspond to any actual development.
+- **Property names are real Opportunity Home developments, but every figure shown
+  against them is invented.** No risk score, household count, occupancy rate, or
+  "leading driver" here reflects the actual condition of any named property.
 - **No real model exists.** References to "model v2.4.1" and its scores describe a
   hypothetical system, not a deployed or validated one.
 - Nothing here should be cited as a finding, a statistic, or evidence about housing

@@ -91,7 +91,7 @@ export type Property = {
 export const properties: Property[] = [
   {
     id: "P-1042",
-    name: "Riverbend Commons",
+    name: "San Juan Square",
     units: 384,
     occupancy: 96.1,
     riskScore: 81,
@@ -100,7 +100,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1188",
-    name: "Highland Terrace",
+    name: "Cassiano Homes",
     units: 499,
     occupancy: 94.8,
     riskScore: 76,
@@ -109,7 +109,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1073",
-    name: "Juniper Court",
+    name: "Villa Veramendi",
     units: 246,
     occupancy: 97.4,
     riskScore: 72,
@@ -118,7 +118,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1205",
-    name: "Cedar Grove Courts",
+    name: "Lincoln Heights Courts",
     units: 312,
     occupancy: 93.2,
     riskScore: 69,
@@ -127,7 +127,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1131",
-    name: "Sunfield Homes",
+    name: "Mirasol Homes",
     units: 268,
     occupancy: 95.5,
     riskScore: 64,
@@ -136,7 +136,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1019",
-    name: "Ridgeway Courts",
+    name: "Alazan Apache Courts",
     units: 501,
     occupancy: 92.7,
     riskScore: 58,
@@ -145,7 +145,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1260",
-    name: "Northgate Apartments",
+    name: "Highview Apartments",
     units: 190,
     occupancy: 98.0,
     riskScore: 41,
@@ -154,7 +154,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1094",
-    name: "Elmwood Apartments",
+    name: "Marie McGuire Apartments",
     units: 202,
     occupancy: 97.9,
     riskScore: 33,
@@ -163,7 +163,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1177",
-    name: "Larkspur Place",
+    name: "Refugio Place",
     units: 156,
     occupancy: 98.6,
     riskScore: 24,
@@ -172,7 +172,7 @@ export const properties: Property[] = [
   },
   {
     id: "P-1288",
-    name: "Willow Creek II",
+    name: "Converse Ranch II",
     units: 224,
     occupancy: 99.1,
     riskScore: 17,
@@ -198,7 +198,7 @@ export type Household = {
 export const households: Household[] = [
   {
     id: "HH-48213",
-    property: "Riverbend Commons",
+    property: "San Juan Square",
     tenure: "3y 2m",
     members: 4,
     riskScore: 92,
@@ -207,7 +207,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-47756",
-    property: "Highland Terrace",
+    property: "Cassiano Homes",
     tenure: "1y 7m",
     members: 2,
     riskScore: 88,
@@ -216,7 +216,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-49001",
-    property: "Juniper Court",
+    property: "Villa Veramendi",
     tenure: "5y 0m",
     members: 5,
     riskScore: 84,
@@ -225,7 +225,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-46330",
-    property: "Cedar Grove Courts",
+    property: "Lincoln Heights Courts",
     tenure: "2y 4m",
     members: 3,
     riskScore: 79,
@@ -234,7 +234,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-48890",
-    property: "Sunfield Homes",
+    property: "Mirasol Homes",
     tenure: "8y 1m",
     members: 1,
     riskScore: 71,
@@ -243,7 +243,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-45102",
-    property: "Ridgeway Courts",
+    property: "Alazan Apache Courts",
     tenure: "4y 6m",
     members: 6,
     riskScore: 63,
@@ -252,7 +252,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-49420",
-    property: "Northgate Apartments",
+    property: "Highview Apartments",
     tenure: "0y 9m",
     members: 2,
     riskScore: 48,
@@ -261,7 +261,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-44017",
-    property: "Elmwood Apartments",
+    property: "Marie McGuire Apartments",
     tenure: "11y 3m",
     members: 1,
     riskScore: 31,
@@ -270,7 +270,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-48774",
-    property: "Larkspur Place",
+    property: "Refugio Place",
     tenure: "2y 0m",
     members: 3,
     riskScore: 22,
@@ -279,7 +279,7 @@ export const households: Household[] = [
   },
   {
     id: "HH-47298",
-    property: "Willow Creek II",
+    property: "Converse Ranch II",
     tenure: "6y 8m",
     members: 4,
     riskScore: 14,
@@ -292,17 +292,17 @@ export const assistantSuggestions = [
   "Which properties drove the drop in negative exits this quarter?",
   "Summarize the top risk drivers across the portfolio.",
   "How many households moved from High to Elevated since March?",
-  "Draft an outreach list for Highland Terrace.",
+  "Draft an outreach list for Cassiano Homes.",
 ];
 
 export const assistantTranscript = [
   {
     role: "user" as const,
-    content: "Why did Riverbend Commons move to the top of the risk list?",
+    content: "Why did San Juan Square move to the top of the risk list?",
   },
   {
     role: "assistant" as const,
     content:
-      "Riverbend Commons's portfolio risk score rose from 68 to 81 over the last two quarters. The largest contributor is rent arrears past 60 days, which now affects 74 of its 384 units — roughly 2.4x the portfolio average. Recertification timeliness is stable, so the shift looks payment-driven rather than administrative. This is demonstration data.",
+      "San Juan Square's portfolio risk score rose from 68 to 81 over the last two quarters. The largest contributor is rent arrears past 60 days, which now affects 74 of its 384 units — roughly 2.4x the portfolio average. Recertification timeliness is stable, so the shift looks payment-driven rather than administrative. This is demonstration data.",
   },
 ];

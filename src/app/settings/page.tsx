@@ -13,14 +13,15 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { portfolio } from "@/lib/mock-data";
 
+// Figures from the underlying move-out analysis. Unlike the dashboard's
+// display data, these are the real exploratory model results.
 const MODEL_FACTS = [
-  { label: "Model version", value: portfolio.modelVersion },
-  { label: "Scored through", value: portfolio.scoredThrough },
-  { label: "Scoring cadence", value: "Monthly, first business day" },
-  { label: "Training window", value: "36 months of exit outcomes" },
-  { label: "Households scored", value: portfolio.activeHouseholds.toLocaleString() },
+  { label: "Status", value: "Exploratory prototype" },
+  { label: "Records analyzed", value: "7,436 move-out events" },
+  { label: "Negative-exit model", value: "Test AUC 0.67" },
+  { label: "Mover-risk model", value: "Test AUC 0.77" },
+  { label: "Known limitation", value: "Scores prior move-outs" },
 ];
 
 const THEMES = [
@@ -72,7 +73,7 @@ export default function SettingsPage() {
           <CardHeader>
             <CardTitle className="text-base">Model</CardTitle>
             <CardDescription>
-              Provenance for every score shown in this workspace.
+              Real results from the underlying analysis — not the display data above.
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -87,6 +88,13 @@ export default function SettingsPage() {
                 </div>
               ))}
             </dl>
+            <p className="text-muted-foreground mt-4 text-xs leading-relaxed">
+              The current model predicts negative outcomes among households that
+              already moved out — not whether an active household is heading that
+              way. Closing that gap requires occupancy counts, service
+              participation, income changes, lease violations, and
+              recertification outcomes.
+            </p>
           </CardContent>
         </Card>
 

@@ -1,5 +1,4 @@
-import { Info } from "lucide-react";
-
+import { DemoNotice } from "@/components/demo-notice";
 import { NegativeExitTrendChart } from "@/components/charts/negative-exit-trend";
 import { RiskDistributionChart } from "@/components/charts/risk-distribution";
 import { PageHeader } from "@/components/page-header";
@@ -13,17 +12,14 @@ export default function DashboardPage() {
     <>
       <PageHeader
         title="Housing stability overview"
-        description={`Portfolio-wide risk signals from the ${portfolio.modelVersion} scoring run, through ${portfolio.scoredThrough}.`}
+        description={`Portfolio-wide risk signals from the prototype scoring run, through ${portfolio.scoredThrough}.`}
         actions={<Badge variant="outline">Jun 2026 scoring run</Badge>}
       />
 
-      <div className="bg-muted/50 text-muted-foreground mb-6 flex items-start gap-2.5 rounded-lg border p-3 text-sm">
-        <Info className="mt-0.5 size-4 shrink-0" aria-hidden />
-        <p>
-          Prototype for demonstration only. Every figure below is fabricated — no
-          real resident or household record is represented.
-        </p>
-      </div>
+      <DemoNotice>
+        Prototype for demonstration only. Every figure below is fabricated — no
+        real resident or household record is represented.
+      </DemoNotice>
 
       <section
         aria-label="Key metrics"

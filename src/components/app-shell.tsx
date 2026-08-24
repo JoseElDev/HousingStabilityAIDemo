@@ -10,6 +10,7 @@ import {
   Menu,
   Moon,
   Search,
+  ShieldCheck,
   Settings,
   Sparkles,
   Sun,
@@ -29,6 +30,7 @@ const NAV = [
   { href: "/properties", label: "Properties", icon: Building2 },
   { href: "/households", label: "Households", icon: Users },
   { href: "/assistant", label: "AI Assistant", icon: Sparkles },
+  { href: "/responsible-use", label: "Data & Privacy", icon: ShieldCheck },
   { href: "/settings", label: "Settings", icon: Settings },
 ];
 
@@ -83,7 +85,7 @@ function SidebarFooter() {
   return (
     <div className="mt-auto px-6 py-5">
       <div className="text-muted-foreground text-xs leading-relaxed">
-        Model <span className="text-foreground font-medium">v2.4.1</span>
+        <span className="text-foreground font-medium">Prototype build</span>
         <br />
         Scored through Jun 30, 2026
       </div>

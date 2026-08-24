@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 
+import { DemoNotice } from "@/components/demo-notice";
 import { PageHeader } from "@/components/page-header";
 import { RiskBadge, RiskMeter } from "@/components/risk-badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -50,6 +51,11 @@ export default function HouseholdsPage() {
         title="Households"
         description="Household-level risk scores with the leading driver behind each prediction."
       />
+
+      <DemoNotice>
+        Every household record below is invented — the identifiers, tenures,
+        risk scores, and contact dates describe no real resident.
+      </DemoNotice>
 
       <div className="mb-4 flex flex-wrap items-center gap-3">
         <div className="relative w-full sm:w-72">

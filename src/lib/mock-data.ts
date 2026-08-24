@@ -27,24 +27,24 @@ export function bandColor(band: RiskBand): string {
 }
 
 export const portfolio = {
-  activeHouseholds: 12480,
+  activeHouseholds: 5674,
   activeHouseholdsDelta: 1.8,
-  highRiskHouseholds: 1136,
+  highRiskHouseholds: 517,
   highRiskDelta: -4.2,
   averageRiskScore: 34.7,
   averageRiskScoreDelta: -1.6,
   negativeExitRate: 6.4,
   negativeExitDelta: -0.9,
-  modelVersion: "v2.4.1",
+  modelVersion: "Prototype",
   scoredThrough: "June 30, 2026",
 };
 
 export const riskDistribution: { band: RiskBand; households: number }[] = [
-  { band: "Low", households: 4890 },
-  { band: "Moderate", households: 3915 },
-  { band: "Elevated", households: 2539 },
-  { band: "High", households: 802 },
-  { band: "Critical", households: 334 },
+  { band: "Low", households: 2223 },
+  { band: "Moderate", households: 1780 },
+  { band: "Elevated", households: 1154 },
+  { band: "High", households: 365 },
+  { band: "Critical", households: 152 },
 ];
 
 /** Negative exits as a share of active households, by month. */
@@ -66,11 +66,10 @@ export const negativeExitTrend = [
 /** 12-point sparkline series backing the stat tiles. */
 export const sparklines = {
   activeHouseholds: [
-    12210, 12244, 12268, 12301, 12290, 12322, 12358, 12371, 12402, 12433, 12461,
-    12480,
+    5551, 5567, 5578, 5593, 5588, 5602, 5619, 5625, 5639, 5653, 5666, 5674,
   ],
   highRiskHouseholds: [
-    1288, 1301, 1274, 1259, 1243, 1236, 1210, 1197, 1181, 1168, 1149, 1136,
+    586, 592, 579, 572, 565, 562, 550, 544, 537, 531, 522, 517,
   ],
   averageRiskScore: [
     37.1, 37.4, 36.9, 36.6, 36.2, 36.0, 35.6, 35.4, 35.2, 35.0, 34.8, 34.7,

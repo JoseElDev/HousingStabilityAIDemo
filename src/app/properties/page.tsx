@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 
+import { DemoNotice } from "@/components/demo-notice";
 import { PageHeader } from "@/components/page-header";
 import { RiskBadge, RiskMeter } from "@/components/risk-badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -32,8 +33,14 @@ export default function PropertiesPage() {
     <>
       <PageHeader
         title="Properties"
-        description="Every property in the portfolio, ranked by its aggregate household risk score."
+        description="A sample of portfolio properties, ranked by aggregate household risk score."
       />
+
+      <DemoNotice>
+        These are real Opportunity Home property names, but every score, unit
+        count, and occupancy figure shown against them is fabricated for this
+        demonstration.
+      </DemoNotice>
 
       <div className="mb-4 flex flex-wrap items-center gap-3">
         <div className="relative w-full sm:w-72">

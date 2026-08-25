@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Send, Sparkles } from "lucide-react";
 
 import { PageHeader } from "@/components/page-header";
@@ -22,6 +22,14 @@ export default function AssistantPage() {
     { role: "user" | "assistant"; content: string }[]
   >(assistantTranscript);
   const [draft, setDraft] = useState("");
+  const scrollRef = useRef<HTMLDivElement>(null);
+
+  // Keep the newest reply in view — without this the conversation scrolls off
+  // the bottom of the fixed-height panel as soon as it overflows.
+  useEffect(() => {
+    const el = scrollRef.current;
+    if (el) el.scrollTop = el.scrollHeight;
+  }, [messages]);
 
   function send(text: string) {
     const trimmed = text.trim();
@@ -42,9 +50,12 @@ export default function AssistantPage() {
       />
 
       <div className="grid gap-4 lg:grid-cols-[1fr_18rem]">
-        <Card className="flex min-h-[32rem] flex-col">
-          <CardContent className="flex flex-1 flex-col gap-4">
-            <div className="flex-1 space-y-4">
+        <Card className="flex h-[calc(100svh-13rem)] max-h-[44rem] min-h-[26rem] flex-col">
+          <CardContent className="flex min-h-0 flex-1 flex-col gap-4">
+            <div
+              ref={scrollRef}
+              className="min-h-0 flex-1 space-y-4 overflow-y-auto pr-1"
+            >
               {messages.map((m, i) => (
                 <div
                   key={i}
@@ -71,7 +82,7 @@ export default function AssistantPage() {
             </div>
 
             <form
-              className="flex items-center gap-2 border-t pt-4"
+              className="flex shrink-0 items-center gap-2 border-t pt-4"
               onSubmit={(e) => {
                 e.preventDefault();
                 send(draft);

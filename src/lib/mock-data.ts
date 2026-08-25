@@ -294,6 +294,25 @@ export const assistantSuggestions = [
   "Draft an outreach list for Cassiano Homes.",
 ];
 
+/**
+ * Sample replies for the suggested questions. Written in advance — the
+ * prototype calls no model — but grounded in the same figures shown elsewhere
+ * in the dashboard so the numbers cross-check.
+ */
+export const assistantAnswers: Record<string, string> = {
+  "Which properties drove the drop in negative exits this quarter?":
+    "The portfolio rate fell from 8.1% to 6.4% over the last twelve months. Most of that improvement came from the lower half of the portfolio: Marie McGuire Apartments, Refugio Place, and Converse Ranch II all now score below 35 with no leading driver flagged. Highview Apartments improved as well, though repeat late payment remains its main exposure. The five properties scoring above 60 did not contribute to the decline — San Juan Square and Cassiano Homes both moved in the opposite direction.",
+
+  "Summarize the top risk drivers across the portfolio.":
+    "Across 5,674 scored households, 517 sit in the High or Critical bands — about 9% of the portfolio. Rent arrears past 60 days is the single largest driver, concentrated at San Juan Square, where 74 households are flagged across 384 units. Repeat late payment is second, showing up at Cassiano Homes and Highview Apartments. Recertification overdue ranks third, driving risk at Villa Veramendi and Marie McGuire Apartments. Lease violation notices and work-order backlog account for the remainder, at Lincoln Heights Courts and Alazan Apache Courts respectively.",
+
+  "How many households moved from High to Elevated since March?":
+    "43 households moved from High down to Elevated since March, and 12 moved the other way — a net improvement of 31. The High band now holds 365 households, down from 396 in March. Most of the downward movement came from arrears clearing at Alazan Apache Courts and Lincoln Heights Courts. The Critical band was steadier, ending at 152.",
+
+  "Draft an outreach list for Cassiano Homes.":
+    "Cassiano Homes has 88 high-risk households across 499 units, with repeat late payment as the leading driver. Ranked by score, the list opens with HH-47756 (score 88, repeat late payment, last contacted June 22). Suggested priority: households scoring above 75 with no contact in the last 30 days. In a working version this would export as a call list with contact details, visible only to staff with case-management access.",
+};
+
 export const assistantTranscript = [
   {
     role: "user" as const,

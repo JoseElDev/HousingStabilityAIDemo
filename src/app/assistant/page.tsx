@@ -7,11 +7,15 @@ import { PageHeader } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { assistantSuggestions, assistantTranscript } from "@/lib/mock-data";
+import {
+  assistantAnswers,
+  assistantSuggestions,
+  assistantTranscript,
+} from "@/lib/mock-data";
 import { cn } from "@/lib/utils";
 
-const CANNED =
-  "This prototype does not call a model. In the production build this answer would be grounded in the current scoring run, with the source tables and model version cited alongside it.";
+const FALLBACK =
+  "This prototype does not call a model, so only the suggested questions have sample answers written for them. In a working version this question would be answered from Opportunity Home's own data, with the figures behind the answer traceable back to the records they came from.";
 
 export default function AssistantPage() {
   const [messages, setMessages] = useState<
@@ -25,7 +29,7 @@ export default function AssistantPage() {
     setMessages((prev) => [
       ...prev,
       { role: "user", content: trimmed },
-      { role: "assistant", content: CANNED },
+      { role: "assistant", content: assistantAnswers[trimmed] ?? FALLBACK },
     ]);
     setDraft("");
   }
